@@ -1,7 +1,7 @@
 # Obesity Level Classification using Machine Learning 
 
 ## Project Overview 
-This project applies maching learning techniques to classify obesity levels based on lifestyle and bahvioral factors. It forms part of an MSc Masters Project at the University of the West of Scotland (UWS). 
+This project applies maching learning techniques to classify obesity levels based on lifestyle and behvioural factors. It forms part of an MSc Masters Project at the University of the West of Scotland (UWS). 
 
 ## Individual Contribution
 **Student:** Christopher Frank
